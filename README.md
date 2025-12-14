@@ -8,7 +8,12 @@
 **Hyperbox** is a lightweight, zero-dependency physics simulation engine designed to run in a standard Linux terminal. It simulates particle kinematics in 4-dimensional space and renders the output using a custom ASCII rasterization pipeline.
 
 ---
+## 📹 Demo
 
+[![asciicast](https://asciinema.org/a/762017.svg)](https://asciinema.org/a/762017)
+
+#### *(Offline? Run `asciinema play assets/demo.cast` to view locally)*
+---
 ## 🚀 Features
 
 * **4D Simulation:** Simulates physics in 4 spatial dimensions ($X, Y, Z, W$).
