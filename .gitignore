@@ -1,0 +1,15 @@
+# --- Executables ---
+box
+ball
+hyperbox
+
+# --- Coverage Data ---
+*.gcno
+*.gcda
+*.gcov
+
+# --- OS/Editor ---
+*.o
+.vscode/
+*.swp
+.DS_Store
